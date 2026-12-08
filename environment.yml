@@ -1,0 +1,10 @@
+name: openmm-enhanced-sampling
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - openmm=8.1.0
+  - mdanalysis=2.9.0
+  - numpy
+  - scipy
+  - matplotlib
