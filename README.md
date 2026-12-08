@@ -1,6 +1,6 @@
 # Enhanced sampling of alanine dipeptide with OpenMM
 
-A hands-on computational biophysics benchmark comparing conventional molecular dynamics (MD), native well-tempered metadynamics (WTMetaD), and umbrella sampling (US). The project focuses on conformational exploration, periodic free-energy reconstruction and statistical diagnostics. It uses OpenMM and MDAnalysis, without requiring PLUMED or GROMACS.
+A hands-on computational biophysics benchmark comparing conventional molecular dynamics (MD), native well-tempered metadynamics (WTMetaD), and umbrella sampling (US). The project focuses on conformational exploration, periodic free-energy reconstruction and statistical diagnostics. It uses OpenMM and MDAnalysis.
 
 ## Main results
 
