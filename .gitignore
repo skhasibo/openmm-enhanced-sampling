@@ -1,0 +1,14 @@
+# Simulation trajectories and restart files
+*.dcd
+*.xml
+*.log
+*.chk
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.swp
+*~
+.DS_Store
